@@ -122,6 +122,20 @@ O pipeline é executado de ponta a ponta pelo job **`pipeline_clima_turismo_meda
 
 ---
 
+---
+
+## 📈 Visualização de Dados (AI/BI Dashboard)
+
+Para consumo executivo, foi criado o painel **Painel Clima e Turismo - Brasil** diretamente no **Databricks AI/BI Dashboards**, conectado à view `workspace.clima_turismo.gold_vw_clima_feriados`.
+
+O dashboard reúne os 4 indicadores principais do negócio:
+* **Top 5 capitais mais quentes** (temperatura média em °C)
+* **Top 5 capitais com maior amplitude térmica média**
+* **Distribuição de capitais por perfil térmico** (`Calor Intenso`, `Agradável`, `Frio / Ameno`)
+* **Comparativo climático entre feriados e dias comuns**
+
+![Evidência do Dashboard no Databricks](docs/evidencia_dashboard.png)
+
 ## 🚀 Como Executar
 
 1. No Databricks, vá em **Workspace → Create → Git folder** e clone este repositório.
