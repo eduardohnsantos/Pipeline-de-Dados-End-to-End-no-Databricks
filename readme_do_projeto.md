@@ -116,7 +116,7 @@ O pipeline é executado de ponta a ponta pelo job **`pipeline_clima_turismo_meda
 
 `01_ingestao_raw` → `02_bronze_delta` → `03_silver_tratamento_upsert` → `04_gold_modelagem_governanca`
 
-![Evidência do Workflow no Databricks](docs/evidencia_workflow.png)
+![Evidência do Workflow no Databricks](docs/evidencia_workflow.PNG)
 
 *(Execução validada com status **Succeeded** em **2m 8s**).*
 
